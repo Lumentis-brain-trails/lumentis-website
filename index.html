@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumentis — Hidden Structures, Brought to Light</title>
+  <meta name="description" content="Lumentis brings neural activity analysis into clinical practice. Data Science consulting and LumentisCBT — AI-powered EEG biomarkers for CBT therapists." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ─── Navigation ──────────────────────────────────────────────────────── -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo"><img src="images/logo.png" alt="Lumentis"></a>
+
+      <ul class="nav-links">
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#product">LumentisCBT</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="#vision">Vision</a></li>
+      <li><a href="#product">LumentisCBT</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ─── Hero ─────────────────────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="label">Vancouver, BC</span>
+        <h1>Hidden Structures,<br/>Waiting to Be Found.<br/><span class="accent-line">Bring Them to Light.</span></h1>
+        <p>
+          We use cutting-edge algorithms stemming from machine learning, network
+          analysis, and high-dimensional geometry to uncover insights in complex
+          data. Our applications include biomedical, industrial, and financial
+          data, with a particular emphasis on time series.
+        </p>
+        <div class="hero-actions">
+          <a href="#product" class="btn btn-primary">Explore our Products</a>
+          <a href="#vision" class="btn btn-outline">Discover our Vision</a>
+          <a href="#services" class="btn btn-outline">Hire for Consulting</a>
+          <a href="mailto:andrea@lumentis.ca?subject=R%26D%20Partnership%20Inquiry" class="btn btn-outline">Inquire about R&amp;D Partnerships</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Vision ───────────────────────────────────────────────────────────── -->
+  <section id="vision">
+    <div class="container">
+      <div class="grid-2">
+        <div class="vision-text reveal">
+          <span class="label">Our Vision</span>
+          <h2>EEG Biomarkers<br/>for Clinical Practice</h2>
+          <p>
+            Neuropsychiatric disorders remain largely diagnosed through subjective
+            assessment. Our long-term mission is to change that.
+          </p>
+          <p>
+            By bringing rigorous neural activity analysis into everyday clinical
+            workflows, Lumentis aims to give clinicians the objective biomarkers they
+            need for more confident diagnosis and more personalised treatment selection.
+          </p>
+          <p>
+            We believe that the mathematics underlying complex systems — topology,
+            geometry, network theory — holds the key to decoding the brain.
+          </p>
+          <p>
+            When something feels wrong in your body, a blood panel gives your doctor
+            a set of numbers, measured against known physiological ranges. From that
+            list alone, they can order further testing or arrive at a diagnosis and
+            treatment plan. We want to build the equivalent for the brain: reproducible,
+            robust, and interpretable numerical biomarkers of neural activity that a
+            neuropsychiatrist can read the same way — to guide, not guess.
+          </p>
+        </div>
+        <div class="vision-img reveal reveal-delay-2">
+          <img src="images/calabi-yau.jpg" alt="Calabi-Yau manifold — mathematical structure underlying complex geometry" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Product — LumentisCBT ─────────────────────────────────────────────── -->
+  <section id="product">
+    <div class="container product-inner">
+      <span class="label reveal">Flagship Product</span>
+      <h2 class="reveal reveal-delay-1">LumentisCBT</h2>
+      <p class="tagline reveal reveal-delay-2">
+        Bridging the gap between neural data and clinical practice. Wearable EEG
+        biomarkers meet AI-driven insight — empowering CBT therapists to treat
+        ADHD, anxiety, burnout, and insomnia with scientific precision.
+      </p>
+
+      <div class="grid-3 product-pillars">
+        <div class="pillar reveal">
+          <div class="pillar-icon" aria-hidden="true">🧠</div>
+          <h3>EEG Biomarkers</h3>
+          <p>
+            Wearable EEG devices track neural activity between sessions.
+            LumentisCBT transforms the raw signals into "neural features" —
+            reproducible, robust, interpretable features that help understand
+            the neurobiology of the patient.
+          </p>
+        </div>
+        <div class="pillar reveal reveal-delay-1">
+          <div class="pillar-icon" aria-hidden="true">🔬</div>
+          <h3>Intelligent Pattern Recognition</h3>
+          <p>
+            Our system matches cognitive data with clinical &amp; patient notes
+            to identify stuck patterns, as well as the effect that treatment has.
+          </p>
+        </div>
+        <div class="pillar reveal reveal-delay-2">
+          <div class="pillar-icon" aria-hidden="true">🤝</div>
+          <h3>Therapist Dashboard</h3>
+          <p>
+            Objective progress monitoring delivered in a therapist-facing interface.
+            Validate clinical hypotheses, track inter-session change, and strengthen
+            the therapeutic alliance with data — not guesswork.
+          </p>
+        </div>
+      </div>
+
+      <div class="product-cta reveal">
+        <a href="#contact" class="btn btn-teal" data-subject="Lumentis - Become an Investor">
+          Become an Investor
+        </a>
+        <a href="#contact" class="btn btn-ghost" data-subject="Lumentis - Join our Beta Clinicians">
+          Join our Beta Clinicians
+        </a>
+        <a href="#contact" class="btn btn-ghost" data-subject="Lumentis - Enroll in a Trial">
+          Enroll in a Trial
+        </a>
+        <a href="#contact" class="btn btn-ghost" data-subject="Lumentis - Become a Partner">
+          Become a Partner
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Services ─────────────────────────────────────────────────────────── -->
+  <section id="services">
+    <div class="container">
+      <span class="label reveal">What We Do Today</span>
+      <h2 class="reveal reveal-delay-1">Data Science Consulting</h2>
+      <p class="reveal reveal-delay-2">
+        Full Stack ML Engineer. We navigate complexity so you don't have to.
+        Specialised expertise at the intersection of advanced mathematics,
+        machine learning, and computer science, with a particular emphasis on
+        anomaly detection.
+        <a href="#about" class="service-link">See More <span aria-hidden="true">→</span></a>
+      </p>
+
+      <div class="service-cards grid-3 reveal">
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🤖</div>
+          <h3>ML &amp; AI Solutions</h3>
+          <p>
+            Custom algorithm and machine learning pipeline design for complex,
+            high-dimensional, and large-scale datasets where off-the-shelf tools
+            fall short. Topological Data Analysis a speciality.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=ML%20AI%20Solutions" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🩺</div>
+          <h3>Biomedical Data Analysis</h3>
+          <p>
+            End-to-end analysis of medical and wearable sensor data — from signal
+            processing and anomaly detection to statistical inference and clinical
+            reporting, with a focus on remote patient monitoring.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Biomedical%20Data%20Consulting" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">⚙️</div>
+          <h3>Industrial Quality Control</h3>
+          <p>
+            Integration of statistical process control and machine learning into
+            manufacturing workflows to proactively detect, predict, and prevent
+            defects before they reach production.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Industrial%20Quality%20Control" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🔧</div>
+          <h3>Model Rescue</h3>
+          <p>
+            Comprehensive audit, optimisation, and repair of underperforming ML
+            systems — whether generating excessive cloud costs, failing in production,
+            or missing latency targets.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Model%20Rescue" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🔬</div>
+          <h3>R&amp;D Partnerships</h3>
+          <p>
+            Embedded data science for university research labs in neuroscience,
+            environmental science, and other domains where data complexity demands
+            rigorous mathematical methods.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=RD%20Partnership" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">📊</div>
+          <h3>Business Insights</h3>
+          <p>
+            Data-driven decision support — churn prediction, dynamic pricing models,
+            and executive dashboards that translate raw data into actionable business
+            intelligence.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Business%20Insights" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🔍</div>
+          <h3>Exploratory Data Analysis</h3>
+          <p>
+            A structured, cost-effective entry point: data cleaning, KPI definition,
+            and robust statistical testing to surface the insights your data already
+            contains.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Exploratory%20Data%20Analysis" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🌐</div>
+          <h3>Express Website Creation</h3>
+          <p>
+            Looking for a simple, few-page website with catchy graphics, low cost,
+            and fast turnaround? We ship your site in just 10 business days across
+            three calls. Find out if your project is eligible.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Express%20Website%20Creation" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">🏃</div>
+          <h3>Intelligent Sports Coaching Tools</h3>
+          <p>
+            Already built a professional app for sports coaches? Take it to the next
+            level with powerful analytics on performance and athletes' movements.
+          </p>
+          <a href="mailto:andrea@lumentis.ca?subject=Intelligent%20Sports%20Coaching%20Tools" class="service-link">
+            Enquire <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="services-cta reveal">
+        <a href="mailto:andrea@lumentis.ca?subject=Consulting%20Enquiry" class="btn btn-primary">
+          Book a Discovery Call
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── About ─────────────────────────────────────────────────────────────── -->
+  <section id="about">
+    <div class="container">
+      <div class="about-header reveal">
+        <span class="label">The Founder</span>
+        <h2>Andrea Marino</h2>
+        <p>
+          CEO &amp; Founder of Lumentis. Mathematician turned neurotechnology
+          entrepreneur — from gold medals at the Italian Mathematical Olympiad
+          to postdoctoral research at the University of Victoria, with a decade
+          of applied data science along the way.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Education + Awards -->
+        <div>
+          <div class="about-deco reveal">
+            <img src="images/knots.png" alt="Mathematical knots — a symbol of interconnected complexity" loading="lazy" />
+          </div>
+
+          <h3 class="reveal" style="margin-bottom: 28px;">Education</h3>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <div class="timeline-year">BSc Mathematics</div>
+              <h4>Scuola Normale Superiore, Pisa</h4>
+              <p>Elite Italian institution, full scholarship competition.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">MSc Mathematics</div>
+              <h4>UPMC Sorbonne Université, Paris</h4>
+              <p>Advanced geometry and analysis, Paris mathematics tradition.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">PhD Mathematics</div>
+              <h4>University of Rome Tor Vergata</h4>
+              <p>Doctoral research in pure and applied mathematics.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">Postdoctoral Fellow</div>
+              <h4>University of Victoria</h4>
+              <p>Neuroscience data analysis and applied topology research.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">MRC — i2I / Beedie SFU</div>
+              <h4>Master in Research Commercialization</h4>
+              <p>Entrepreneurship and technology transfer, Simon Fraser University.</p>
+            </div>
+          </div>
+
+          <h3 class="reveal" style="margin: 48px 0 20px;">Awards</h3>
+          <div class="awards reveal">
+            <span class="award-badge badge-gold">🥇 Gold — Math Olympiad</span>
+            <span class="award-badge badge-gold">🥇 Gold — Math Olympiad</span>
+            <span class="award-badge badge-silver">🥈 Silver — Math Olympiad</span>
+            <span class="award-badge badge-bronze">🥉 Bronze — Math Olympiad</span>
+            <span class="award-badge badge-silver">🥈 Silver — Informatics Olympiad</span>
+          </div>
+        </div>
+
+        <!-- Right: Experience -->
+        <div>
+          <h3 class="reveal" style="margin-bottom: 28px;">Experience</h3>
+
+          <div class="exp-cols reveal">
+            <div class="exp-col">
+              <h4>Education &amp; Teaching</h4>
+              <ul>
+                <li>Sessional Teacher, University of Victoria</li>
+                <li>Content Creator, Brilliant.org</li>
+                <li>Math Olympiad Camp Organizer</li>
+                <li>Python Teacher, Generation.org Bootcamps</li>
+                <li>Private Lessons &amp; University Admission Coach</li>
+              </ul>
+            </div>
+            <div class="exp-col">
+              <h4>Consulting</h4>
+              <ul>
+                <li>Biomedical Data Consulting — Remote Patient Monitoring, Orangee</li>
+                <li>Tech Consulting — Cooperativa Sophia</li>
+                <li>Brain Data Analyst Collaboration — ISS (Italian National Institute of Health)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-deco reveal" style="margin-top: 48px;">
+            <img src="images/braids.png" alt="Braid diagrams — a symbol of interwoven mathematical structure" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="skills reveal">
+        <h3 style="margin-bottom: 28px;">Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h4>Machine Learning &amp; AI</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Python (Pandas, scikit-learn, PyTorch, TensorFlow, NumPy)</span>
+              <span class="skill-tag">Deep Neural Networks &amp; Classical ML</span>
+              <span class="skill-tag">Model Optimization (Numba, Vectorization, ONNX, vLLM)</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Engineering &amp; Infrastructure</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">HPC &amp; Parallel Computing (Slurm)</span>
+              <span class="skill-tag">Linux &amp; Git</span>
+              <span class="skill-tag">APIs (FastAPI, Docker)</span>
+              <span class="skill-tag">Databases (BigQuery, SQL)</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Tools &amp; Automation</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Google Sheets</span>
+              <span class="skill-tag">Tableau / MATLAB / Octave</span>
+              <span class="skill-tag">AI Coding Agents (Claude Code, n8n)</span>
+              <span class="skill-tag">Web Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Contact ───────────────────────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="container contact-inner">
+      <span class="label reveal">Get in Touch</span>
+      <h2 class="reveal reveal-delay-1">Let's Work Together</h2>
+      <p class="reveal reveal-delay-2">
+        Whether you need a data science partner, want to invest in LumentisCBT,
+        or simply want to learn more — we'd love to hear from you.
+      </p>
+
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <div class="info-item">
+            <h4>Email</h4>
+            <p><a href="mailto:andrea@lumentis.ca">andrea@lumentis.ca</a></p>
+          </div>
+          <div class="info-item">
+            <h4>Office</h4>
+            <p>329 Howe St, Unit 272<br/>Vancouver BC V6C 3N2<br/>Canada</p>
+          </div>
+          <div class="info-item">
+            <h4>Founder</h4>
+            <p>Andrea Marino<br/>CEO &amp; Founder</p>
+          </div>
+        </div>
+
+        <!-- Netlify Form -->
+        <form
+          id="contact-form"
+          name="contact"
+          method="POST"
+          data-netlify="true"
+          data-netlify-honeypot="bot-field"
+          class="contact-form reveal reveal-delay-1"
+          novalidate
+        >
+          <input type="hidden" name="form-name" value="contact" />
+          <div hidden>
+            <label>Don't fill this out: <input name="bot-field" /></label>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Select a subject…</option>
+              <optgroup label="LumentisCBT">
+                <option value="Lumentis - Become an Investor">Lumentis - Become an Investor</option>
+                <option value="Lumentis - Join our Beta Clinicians">Lumentis - Join our Beta Clinicians</option>
+                <option value="Lumentis - Enroll in a Trial">Lumentis - Enroll in a Trial</option>
+                <option value="Lumentis - Become a Partner">Lumentis - Become a Partner</option>
+              </optgroup>
+              <optgroup label="Data Science Consulting">
+                <option value="Data Science - ML &amp; AI Solutions">Data Science - ML &amp; AI Solutions</option>
+                <option value="Data Science - Biomedical Data Analysis">Data Science - Biomedical Data Analysis</option>
+                <option value="Data Science - Industrial Quality Control">Data Science - Industrial Quality Control</option>
+                <option value="Data Science - Model Rescue">Data Science - Model Rescue</option>
+                <option value="Data Science - R&amp;D Partnerships">Data Science - R&amp;D Partnerships</option>
+                <option value="Data Science - Business Insights">Data Science - Business Insights</option>
+                <option value="Data Science - Exploratory Data Analysis">Data Science - Exploratory Data Analysis</option>
+                <option value="Data Science - Express Website Creation">Data Science - Express Website Creation</option>
+                <option value="Data Science - Intelligent Sports Coaching Tools">Data Science - Intelligent Sports Coaching Tools</option>
+              </optgroup>
+              <option value="other">Other…</option>
+            </select>
+          </div>
+
+          <div class="form-field" id="subject-other-field" hidden>
+            <label for="subject-other">Please specify</label>
+            <input type="text" id="subject-other" name="subject-other" placeholder="Tell us what you're interested in" />
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project or question…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ───────────────────────────────────────────────────────────── -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo"><img src="images/logo-dark-bg.png" alt="Lumentis"></span>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#vision">Vision</a>
+        <a href="#product">LumentisCBT</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">© 2026 Lumentis Analytics Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
