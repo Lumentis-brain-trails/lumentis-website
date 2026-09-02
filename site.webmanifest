@@ -1,0 +1,21 @@
+{
+  "name": "Lumentis",
+  "short_name": "Lumentis",
+  "description": "Lumentis brings neural activity analysis into clinical practice. Data Science consulting and LumentisCBT — AI-powered EEG biomarkers for CBT therapists.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#6C63FF",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
