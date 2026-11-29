@@ -26,7 +26,7 @@ Brief for anyone, human or agent, working on this site. Updated November 2026.
   indicators a clinician can read between visits.
 - **Braintrails** is the first app: cognitive training for mild cognitive impairment
   (Easy = guided exercises without a headband; Premium = neurofeedback with an EEG
-  headband). The app lives at https://www.lumentis.online (Log in / Create an account).
+  headband). The app lives at https://www.braintrails.online (Log in / Create an account).
   More apps for other conditions may follow; they share the same platform and
   clinician dashboard.
 - Long term: numerical biomarkers of neural activity, "a blood test for the brain".
@@ -48,9 +48,9 @@ Brief for anyone, human or agent, working on this site. Updated November 2026.
 - Site copy is in English.
 
 ## Team
-- Andrea Marino, CEO and Founder (andrea@lumentis.ca; education, awards and
+- Andrea Marino, PhD, CEO and Founder (andrea@lumentis.ca; education, awards and
   experience are in the Team section and in `CV_marino.pdf`).
-- Gabriella Pernice, Co-founder and CPO.
-- Alessio, Co-founder and CTO.
+- Gabriella P., PhD, Co-founder and CPO (shown as "Gabriella P., PhD").
+- Alessio A., PhD, Co-founder and CTO (shown as "Alessio A., PhD").
 
 Office: 329 Howe St, Unit 272, Vancouver BC V6C 3N2, Canada.
