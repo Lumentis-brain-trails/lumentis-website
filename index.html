@@ -1,588 +1,464 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lumentis — Hidden Structures, Brought to Light</title>
-  <meta name="description" content="Lumentis brings neural activity analysis into clinical practice. Data Science consulting and LumentisCBT — AI-powered EEG biomarkers for CBT therapists." />
-  <link rel="canonical" href="https://lumentis.ca/" />
-  <meta name="theme-color" content="#6C63FF" />
-
-  <!-- OpenGraph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://lumentis.ca/" />
-  <meta property="og:site_name" content="Lumentis" />
-  <meta property="og:locale" content="en_CA" />
-  <meta property="og:title" content="Lumentis — Hidden Structures, Brought to Light" />
-  <meta property="og:description" content="Lumentis brings neural activity analysis into clinical practice. Data Science consulting and LumentisCBT — AI-powered EEG biomarkers for CBT therapists." />
-  <meta property="og:image" content="https://lumentis.ca/images/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Colored network graph on a light background, symbolizing Lumentis's work uncovering structure in complex data." />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Lumentis — Hidden Structures, Brought to Light" />
-  <meta name="twitter:description" content="Lumentis brings neural activity analysis into clinical practice. Data Science consulting and LumentisCBT — AI-powered EEG biomarkers for CBT therapists." />
-  <meta name="twitter:image" content="https://lumentis.ca/images/og-image.jpg" />
-  <meta name="twitter:image:alt" content="Colored network graph on a light background, symbolizing Lumentis's work uncovering structure in complex data." />
-
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Lumentis",
-    "url": "https://lumentis.ca/",
-    "logo": "https://lumentis.ca/images/logo.png",
-    "description": "Lumentis brings neural activity analysis into clinical practice. Data Science consulting and LumentisCBT — AI-powered EEG biomarkers for CBT therapists.",
-    "email": "andrea@lumentis.ca",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "329 Howe St, Unit 272",
-      "addressLocality": "Vancouver",
-      "addressRegion": "BC",
-      "postalCode": "V6C 3N2",
-      "addressCountry": "CA"
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Andrea Marino"
-    }
-  }
-  </script>
-
-  <!-- Icons & Manifest -->
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/main.css" />
-  <link rel="stylesheet" href="css/animations.css" />
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"> <!-- www2 draft: remove when it replaces www -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lumentis · Strutture nascoste, portate alla luce</title>
+<meta name="description" content="Lumentis trasforma l'EEG di una fascia indossabile in indicatori chiari e riproducibili per i clinici, tra una seduta e l'altra. Neurotecnologia e data science da Vancouver.">
+<meta name="theme-color" content="#07090e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumentis · Strutture nascoste, portate alla luce">
+<meta property="og:description" content="Diamo forma ai segnali del cervello: EEG indossabile, AI e matematica dei sistemi complessi al servizio della pratica clinica.">
+<meta property="og:locale" content="it_IT">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-  <!-- ─── Navigation ──────────────────────────────────────────────────────── -->
-  <nav id="nav" role="navigation" aria-label="Main navigation">
-    <div class="container nav-inner">
-      <a href="#hero" class="nav-logo"><img src="images/logo.png" alt="Lumentis"></a>
+<!-- brand symbol, defined once -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="orbGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60d8e8"/><stop offset=".42" stop-color="#f9ba4a"/><stop offset=".72" stop-color="#ff9cce"/><stop offset="1" stop-color="#a082ee"/>
+    </linearGradient>
+    <linearGradient id="trailGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f9ba4a"/><stop offset=".33" stop-color="#60d8e8"/><stop offset=".66" stop-color="#a082ee"/><stop offset="1" stop-color="#ff9cce"/>
+    </linearGradient>
+    <filter id="orbBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6"/></filter>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <symbol id="orb" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="13" fill="url(#orbGrad)" filter="url(#orbBlur)" opacity=".9"/>
+      <circle cx="20" cy="20" r="11" fill="url(#orbGrad)"/>
+      <path d="M23.5 2.5 C 31 10, 12 13.5, 18.5 20 S 11 31, 16.5 37.5" fill="none" stroke="#07090e" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
 
-      <ul class="nav-links">
-        <li><a href="#vision">Vision</a></li>
-        <li><a href="#product">LumentisCBT</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
-      </ul>
-
-      <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+<nav class="nav" aria-label="Principale">
+  <div class="wrap">
+    <div class="nav-inner">
+      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#orb"/></svg>Lumentis</a>
+      <div class="nav-links">
+        <a href="#cosa-facciamo">Cosa facciamo</a>
+        <a href="#come-funziona">Come funziona</a>
+        <a href="#prodotti">Prodotti</a>
+        <a href="#ricerca">Ricerca</a>
+        <a href="#consulenza">Consulenza</a>
+        <a href="#team">Team</a>
+      </div>
+      <div class="nav-cta">
+        <a class="nav-login" href="#prodotti">Accedi</a>
+        <a class="btn btn-primary btn-sm" href="#contatti">Contattaci</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navSheet">Menu</button>
     </div>
-  </nav>
-
-  <!-- Mobile menu -->
-  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation">
-    <ul>
-      <li><a href="#vision">Vision</a></li>
-      <li><a href="#product">LumentisCBT</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+    <div class="nav-sheet" id="navSheet">
+      <a href="#cosa-facciamo">Cosa facciamo</a>
+      <a href="#come-funziona">Come funziona</a>
+      <a href="#prodotti">Prodotti</a>
+      <a href="#ricerca">Ricerca</a>
+      <a href="#consulenza">Consulenza</a>
+      <a href="#team">Team</a>
+      <a href="#contatti">Contatti</a>
+    </div>
   </div>
+</nav>
 
-  <!-- ─── Hero ─────────────────────────────────────────────────────────────── -->
-  <section id="hero">
-    <div class="container">
-      <div class="hero-content">
-        <span class="label">Vancouver, BC</span>
-        <h1>Hidden Structures,<br/>Waiting to Be Found.<br/><span class="accent-line">Bring Them to Light.</span></h1>
-        <p>
-          We use cutting-edge algorithms stemming from machine learning, network
-          analysis, and high-dimensional geometry to uncover insights in complex
-          data. Our applications include biomedical, industrial, and financial
-          data, with a particular emphasis on time series.
-        </p>
-        <div class="hero-actions">
-          <a href="#product" class="btn btn-primary">Explore our Products</a>
-          <a href="#vision" class="btn btn-outline">Discover our Vision</a>
-          <a href="#services" class="btn btn-outline">Hire for Consulting</a>
-          <a href="mailto:andrea@lumentis.ca?subject=R%26D%20Partnership%20Inquiry" class="btn btn-outline">Inquire about R&amp;D Partnerships</a>
+<main>
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <canvas class="hero-terrain" id="heroTerrain" aria-hidden="true"></canvas>
+  <div class="blob blob-a" aria-hidden="true"></div>
+  <div class="blob blob-b" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow load" style="--i:0"><span class="dot"></span>Strutture nascoste, portate alla luce</p>
+    <h1 class="load" style="--i:1">Diamo <span class="grad">forma</span> ai segnali del cervello.</h1>
+    <p class="lead load" style="--i:2">Lumentis trasforma l'EEG di una fascia indossabile in <strong>indicatori chiari e riproducibili</strong>, che lo psicoterapeuta legge tra una seduta e l'altra. Matematica dei sistemi complessi al servizio della pratica clinica.</p>
+    <div class="cta-row load" style="--i:3">
+      <a class="btn btn-primary" href="#come-funziona">Scopri come funziona <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#contatti" data-subject="Lumentis - Join our Beta Clinicians">Entra nella beta per clinici</a>
+    </div>
+  </div>
+  <div class="hero-legend wrap load" style="--i:6">
+    <span class="note">Paesaggio EEG simulato · θ 4–8 Hz · α 8–12 Hz · β 13–30 Hz</span>
+    <span class="note">Muovi il cursore sulle montagne</span>
+  </div>
+</header>
+
+<section class="facts" aria-label="Lumentis in breve">
+  <div class="wrap facts-grid">
+    <div class="fact"><span class="k">Sede</span><span class="v">Vancouver, BC</span></div>
+    <div class="fact"><span class="k">Mercati</span><span class="v">Canada e Italia</span></div>
+    <div class="fact"><span class="k">Primo focus clinico</span><span class="v">Declino cognitivo lieve</span></div>
+    <div class="fact"><span class="k">Oggi</span><span class="v">Consulenza data science</span></div>
+  </div>
+</section>
+
+<!-- ================= COSA FACCIAMO ================= -->
+<section class="section" id="cosa-facciamo">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><span class="dot"></span>Cosa facciamo</span>
+      <h2>Dal segnale cerebrale a decisioni cliniche più informate.</h2>
+      <p>I disturbi neuropsichiatrici si diagnosticano ancora soprattutto con valutazioni soggettive. Lumentis porta un'analisi rigorosa dell'attività neurale nel lavoro quotidiano dei clinici, con strumenti che misurano, interpretano e accompagnano il percorso del paziente.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <canvas class="viz" id="vizSignal" aria-label="Animazione di quattro canali EEG"></canvas>
+        <h3>Misuriamo <span class="note">EEG indossabile</span></h3>
+        <p>Una fascia EEG registra l'attività cerebrale a casa, tra una seduta e l'altra, in sessioni brevi e guidate.</p>
+      </article>
+      <article class="pillar">
+        <canvas class="viz" id="vizNetwork" aria-label="Animazione di una rete di nodi"></canvas>
+        <h3>Interpretiamo <span class="note">AI e topologia</span></h3>
+        <p>Machine learning, analisi di rete e geometria ad alta dimensionalità trasformano il segnale grezzo in <em>neural features</em> robuste e interpretabili.</p>
+      </article>
+      <article class="pillar">
+        <canvas class="viz" id="vizProgress" aria-label="Animazione dei progressi tra le sessioni"></canvas>
+        <h3>Accompagniamo <span class="note">terapeuta e paziente</span></h3>
+        <p>Il terapeuta segue i progressi in una dashboard. Il paziente si allena con un neurofeedback che si adatta a lui nel tempo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BRAIN LANDSCAPE ================= -->
+<section class="section" id="paesaggio" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><span class="dot"></span>Brain landscape</span>
+      <h2>Ogni sessione diventa un paesaggio.</h2>
+      <p>Il nostro modello proietta gli stati neurali su una mappa. Montagne e valli cambiano con l'attività del cervello: confrontando due momenti si vede cosa è cambiato, e di quanto.</p>
+    </div>
+    <div class="landscape-grid">
+      <div class="land-card">
+        <canvas id="landTerrain" aria-label="Paesaggio neurale interattivo"></canvas>
+        <div class="corner"><span class="note" id="landLabel">Stato · Riposo a occhi chiusi</span><span class="note">Dati simulati</span></div>
+      </div>
+      <div class="land-panel">
+        <div class="states" role="group" aria-label="Scegli uno stato">
+          <button class="state-btn" type="button" data-state="riposo" aria-pressed="true">Riposo a occhi chiusi <span class="pip"></span></button>
+          <button class="state-btn" type="button" data-state="focus" aria-pressed="false">Compito di attenzione <span class="pip"></span></button>
+          <button class="state-btn" type="button" data-state="stress" aria-pressed="false">Attivazione da stress <span class="pip"></span></button>
+          <button class="state-btn" type="button" data-state="dopo" aria-pressed="false">Dopo l'esercizio CBT <span class="pip"></span></button>
         </div>
+        <div class="bands" aria-label="Potenza relativa per banda">
+          <div class="band"><span>θ 4–8 Hz</span><span class="bar"><span class="fill" id="bTheta" style="--w:22%; background:var(--trail-a)"></span></span><span class="val" id="vTheta">22%</span></div>
+          <div class="band"><span>α 8–12 Hz</span><span class="bar"><span class="fill" id="bAlpha" style="--w:52%; background:var(--trail-b)"></span></span><span class="val" id="vAlpha">52%</span></div>
+          <div class="band"><span>β 13–30 Hz</span><span class="bar"><span class="fill" id="bBeta" style="--w:26%; background:var(--trail-c)"></span></span><span class="val" id="vBeta">26%</span></div>
+        </div>
+        <p class="caption" id="landCaption" aria-live="polite">Occhi chiusi, respiro lento. Il ritmo alfa domina e il paesaggio si fa ampio e regolare.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ─── Vision ───────────────────────────────────────────────────────────── -->
-  <section id="vision">
-    <div class="container">
-      <div class="grid-2">
-        <div class="vision-text reveal">
-          <span class="label">Our Vision</span>
-          <h2>EEG Biomarkers<br/>for Clinical Practice</h2>
-          <p>
-            Neuropsychiatric disorders remain largely diagnosed through subjective
-            assessment. Our long-term mission is to change that.
-          </p>
-          <p>
-            By bringing rigorous neural activity analysis into everyday clinical
-            workflows, Lumentis aims to give clinicians the objective biomarkers they
-            need for more confident diagnosis and more personalised treatment selection.
-          </p>
-          <p>
-            We believe that the mathematics underlying complex systems — topology,
-            geometry, network theory — holds the key to decoding the brain.
-          </p>
-          <p>
-            When something feels wrong in your body, a blood panel gives your doctor
-            a set of numbers, measured against known physiological ranges. From that
-            list alone, they can order further testing or arrive at a diagnosis and
-            treatment plan. We want to build the equivalent for the brain: reproducible,
-            robust, and interpretable numerical biomarkers of neural activity that a
-            neuropsychiatrist can read the same way — to guide, not guess.
-          </p>
+<!-- ================= COME FUNZIONA ================= -->
+<section class="section" id="come-funziona" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><span class="dot"></span>Come funziona</span>
+      <h2>Quattro passi, dalla fascia alla seduta.</h2>
+    </div>
+    <div class="steps">
+      <div class="step" style="--c:var(--trail-a)"><span class="num">01</span><h3>Indossa la fascia</h3><p>A casa, tra una seduta e l'altra. Sessioni brevi, circa 16 minuti, guidate dall'app.</p></div>
+      <div class="step" style="--c:var(--trail-b)"><span class="num">02</span><h3>Il segnale prende forma</h3><p>I nostri modelli estraggono pattern latenti dall'EEG grezzo e li trasformano in neural features riproducibili.</p></div>
+      <div class="step" style="--c:var(--trail-c)"><span class="num">03</span><h3>Il terapeuta legge i progressi</h3><p>La dashboard incrocia dati neurali e note cliniche: mostra i pattern ricorrenti e l'effetto del trattamento.</p></div>
+      <div class="step" style="--c:var(--trail-d)"><span class="num">04</span><h3>Il neurofeedback si personalizza</h3><p>Dopo la calibrazione, uno stimolo visivo reagisce in tempo reale e il cervello impara a cercare la calma.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRODOTTI ================= -->
+<section class="section" id="prodotti" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><span class="dot"></span>Prodotti</span>
+      <h2>Uno strumento per il terapeuta, uno per il paziente.</h2>
+    </div>
+    <div class="products">
+      <article class="product">
+        <div class="product-visual">
+          <canvas id="vizDash" aria-label="Esempio di grafico dei progressi nella dashboard"></canvas>
+          <div class="chip-row"><span class="chip"><i>●</i> Variazione tra sedute</span><span class="chip">Pattern ricorrente segnalato</span></div>
         </div>
-        <div class="vision-img reveal reveal-delay-2">
-          <img src="images/calabi-yau.jpg" alt="Calabi-Yau manifold — mathematical structure underlying complex geometry" loading="lazy" />
+        <div class="product-body">
+          <span class="tag">Prodotto di punta · per terapeuti CBT</span>
+          <h3>LumentisCBT</h3>
+          <p class="lede">Il ponte tra dati neurali e pratica clinica. Biomarcatori EEG indossabili e analisi AI a supporto degli psicoterapeuti cognitivo-comportamentali che lavorano su ansia, ADHD, burnout e insonnia.</p>
+          <ul class="feat">
+            <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 9h3l2-5 3 10 2-6 1.5 3H17" fill="none" stroke="url(#trailGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Biomarcatori EEG.</b> I segnali registrati tra le sedute diventano neural features riproducibili, robuste e interpretabili.</span></li>
+            <li><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="4" cy="5" r="2" fill="#60d8e8"/><circle cx="14" cy="4" r="2" fill="#a082ee"/><circle cx="9" cy="14" r="2" fill="#ff9cce"/><path d="M4 5 14 4 9 14Z" fill="none" stroke="#9ea8bd" stroke-width="1"/></svg><span><b>Riconoscimento dei pattern.</b> Incrocia i dati cognitivi con le note cliniche e del paziente per individuare i pattern bloccati e l'effetto del trattamento.</span></li>
+            <li><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="9" width="3" height="7" rx="1" fill="#f9ba4a"/><rect x="7.5" y="5" width="3" height="11" rx="1" fill="#60d8e8"/><rect x="13.5" y="2" width="3" height="14" rx="1" fill="#a082ee"/></svg><span><b>Dashboard per il terapeuta.</b> Monitoraggio oggettivo dei progressi per verificare le ipotesi cliniche e rafforzare l'alleanza terapeutica.</span></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contatti" data-subject="Lumentis - Join our Beta Clinicians">Unisciti ai clinici beta</a>
+            <a class="btn btn-ghost" href="#contatti" data-subject="Lumentis - Become a Partner">Diventa partner</a>
+          </div>
         </div>
+      </article>
+
+      <article class="product">
+        <div class="product-visual">
+          <svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-label="Animazione di un sentiero che prende forma">
+            <defs>
+              <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff1f"/></pattern>
+            </defs>
+            <rect width="480" height="270" fill="url(#dots)"/>
+            <path d="M-10 210 C 60 200, 70 120, 140 130 S 210 220, 270 170 S 330 60, 400 90 S 470 150, 500 120" fill="none" stroke="url(#trailGrad)" stroke-width="14" stroke-linecap="round" opacity=".55" filter="url(#glow)" pathLength="1" class="trail-path"/>
+            <path d="M-10 210 C 60 200, 70 120, 140 130 S 210 220, 270 170 S 330 60, 400 90 S 470 150, 500 120" fill="none" stroke="url(#trailGrad)" stroke-width="5" stroke-linecap="round" pathLength="1" class="trail-path"/>
+            <g transform="translate(210 26)"><use href="#orb" width="60" height="60"/></g>
+          </svg>
+        </div>
+        <div class="product-body">
+          <span class="tag">App per il paziente · seguita dal terapeuta</span>
+          <h3>Brain Trails</h3>
+          <p class="lede">Indossa la fascia, scegli uno stimolo, guarda il tuo sentiero prendere forma. Il training si svolge a casa, il terapeuta ne segue l'andamento.</p>
+          <div class="tiers">
+            <div class="tier"><span class="note">Easy</span><b>Training cognitivo</b><span>Esercizi guidati, senza fascia.</span></div>
+            <div class="tier"><span class="note">Premium</span><b>Neurofeedback</b><span>Con fascia EEG, personalizzato nel tempo.</span></div>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#prodotti">Accedi</a>
+            <a class="btn btn-ghost" href="#prodotti">Crea un account</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RICERCA ================= -->
+<section class="section" id="ricerca" style="padding-top:0">
+  <div class="wrap research">
+    <div>
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span>Ricerca clinica</span>
+        <h2>Partiamo dal declino cognitivo lieve.</h2>
+        <p>Il primo trial, con un laboratorio di neuroscienze a Victoria, valuta il neurofeedback personalizzato negli adulti con declino cognitivo lieve (MCI). Il reclutamento passa da un ospedale locale e da un centro per l'invecchiamento.</p>
+      </div>
+      <dl class="spec">
+        <div><dt>Partecipanti</dt><dd>48 adulti con MCI</dd></div>
+        <div><dt>Durata</dt><dd>8 settimane, 3 sessioni a settimana a casa</dd></div>
+        <div><dt>Disegno</dt><dd>Doppio cieco, con controllo sham</dd></div>
+        <div><dt>Valutazioni</dt><dd>Baseline, metà percorso, fine e follow-up a 1 mese</dd></div>
+      </dl>
+      <div class="verticals">
+        <span class="note" style="align-self:center; margin-right:4px">Poi:</span>
+        <span class="tag">ADHD</span><span class="tag">Ansia</span><span class="tag">Burnout</span><span class="tag">Insonnia</span>
+      </div>
+      <div class="cta-row" style="margin-top:28px">
+        <a class="btn btn-primary" href="#contatti" data-subject="Lumentis - Enroll in a Trial">Partecipa a un trial</a>
+        <a class="btn btn-ghost" href="#contatti" data-subject="Lumentis - Join our Beta Clinicians">Sei un clinico? Parliamone</a>
       </div>
     </div>
-  </section>
-
-  <!-- ─── Product — LumentisCBT ─────────────────────────────────────────────── -->
-  <section id="product">
-    <div class="container product-inner">
-      <span class="label reveal">Flagship Product</span>
-      <h2 class="reveal reveal-delay-1">LumentisCBT</h2>
-      <p class="tagline reveal reveal-delay-2">
-        Bridging the gap between neural data and clinical practice. Wearable EEG
-        biomarkers meet AI-driven insight — empowering CBT therapists to treat
-        ADHD, anxiety, burnout, and insomnia with scientific precision.
-      </p>
-
-      <div class="grid-3 product-pillars">
-        <div class="pillar reveal">
-          <div class="pillar-icon" aria-hidden="true">🧠</div>
-          <h3>EEG Biomarkers</h3>
-          <p>
-            Wearable EEG devices track neural activity between sessions.
-            LumentisCBT transforms the raw signals into "neural features" —
-            reproducible, robust, interpretable features that help understand
-            the neurobiology of the patient.
-          </p>
-        </div>
-        <div class="pillar reveal reveal-delay-1">
-          <div class="pillar-icon" aria-hidden="true">🔬</div>
-          <h3>Intelligent Pattern Recognition</h3>
-          <p>
-            Our system matches cognitive data with clinical &amp; patient notes
-            to identify stuck patterns, as well as the effect that treatment has.
-          </p>
-        </div>
-        <div class="pillar reveal reveal-delay-2">
-          <div class="pillar-icon" aria-hidden="true">🤝</div>
-          <h3>Therapist Dashboard</h3>
-          <p>
-            Objective progress monitoring delivered in a therapist-facing interface.
-            Validate clinical hypotheses, track inter-session change, and strengthen
-            the therapeutic alliance with data — not guesswork.
-          </p>
-        </div>
+    <div class="sessions" id="sessions">
+      <div class="sg-head"><b>Il protocollo, sessione per sessione</b><span class="note" id="sgCounter">24 / 24 sessioni</span></div>
+      <div class="sg" id="sg" aria-hidden="true"></div>
+      <div class="sg-weeks" aria-hidden="true">
+        <span class="note">S1</span><span class="note">S2</span><span class="note">S3</span><span class="note">S4</span><span class="note">S5</span><span class="note">S6</span><span class="note">S7</span><span class="note">S8</span>
       </div>
+      <div class="sg-total"><span class="big" id="sgMin">384</span><span>minuti di training a casa · 24 sessioni da 16 minuti</span></div>
+    </div>
+  </div>
+</section>
 
-      <div class="product-cta reveal">
-        <a href="#contact" class="btn btn-teal" data-subject="Lumentis - Become an Investor">
-          Become an Investor
-        </a>
-        <a href="#contact" class="btn btn-ghost" data-subject="Lumentis - Join our Beta Clinicians">
-          Join our Beta Clinicians
-        </a>
-        <a href="#contact" class="btn btn-ghost" data-subject="Lumentis - Enroll in a Trial">
-          Enroll in a Trial
-        </a>
-        <a href="#contact" class="btn btn-ghost" data-subject="Lumentis - Become a Partner">
-          Become a Partner
-        </a>
+<!-- ================= VISIONE ================= -->
+<section class="section" id="visione" style="padding-top:0">
+  <div class="wrap">
+    <div class="vision">
+      <div class="vision-text">
+        <span class="eyebrow"><span class="dot"></span>Visione</span>
+        <div class="section-head"><h2>Un'analisi del sangue, per il cervello.</h2></div>
+        <p>Quando qualcosa non va nel corpo, un'analisi del sangue dà al medico una serie di numeri, confrontati con intervalli di riferimento noti. Da quella lista può decidere altri esami, arrivare a una diagnosi, scegliere un trattamento.</p>
+        <p>Vogliamo costruire lo stesso per il cervello: biomarcatori numerici dell'attività neurale, riproducibili, robusti e interpretabili, che un neuropsichiatra possa leggere allo stesso modo.</p>
+        <blockquote>Per orientare, non per indovinare.</blockquote>
+        <p style="font-size:15px">Crediamo che la matematica dei sistemi complessi, cioè topologia, geometria e teoria delle reti, sia la chiave per decodificare il cervello.</p>
+      </div>
+      <div class="report" id="report">
+        <div class="report-head">
+          <div><b>Referto neurale</b><span class="note">Sessione 12 · 16 min · AF7 AF8 TP9 TP10</span></div>
+          <span class="tag tag-draft">Esempio illustrativo</span>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="name">Potenza alfa relativa<small>8–12 Hz · rif. 0,20–0,40</small></span><span class="num">0,31</span><span class="track" style="--lo:33.3%;--hi:66.7%;--v:51.7%"><span class="zone"></span><span class="marker"></span></span></div>
+          <div class="row"><span class="name">Frequenza di picco alfa<small>IAPF · rif. 8,5–11,5 Hz</small></span><span class="num">9,8 <small>Hz</small></span><span class="track" style="--lo:25%;--hi:75%;--v:46.7%"><span class="zone"></span><span class="marker"></span></span></div>
+          <div class="row"><span class="name">Asimmetria frontale alfa<small>AF8 − AF7 · rif. −0,10–0,10</small></span><span class="num">+0,04</span><span class="track" style="--lo:33.3%;--hi:66.7%;--v:56.7%"><span class="zone"></span><span class="marker"></span></span></div>
+          <div class="row high"><span class="name">Potenza theta frontale<small>4–8 Hz · rif. 0,15–0,35</small></span><span class="num">0,38 ↑</span><span class="track" style="--lo:25%;--hi:58.3%;--v:63.3%"><span class="zone"></span><span class="marker"></span></span></div>
+          <div class="row"><span class="name">Complessità del segnale<small>entropia campionaria · rif. 1,1–1,9</small></span><span class="num">1,42</span><span class="track" style="--lo:30%;--hi:70%;--v:46%"><span class="zone"></span><span class="marker"></span></span></div>
+          <div class="row"><span class="name">Stabilità tra sessioni<small>correlazione dei pattern · rif. ≥ 0,70</small></span><span class="num">0,86</span><span class="track" style="--lo:70%;--hi:100%;--v:86%"><span class="zone"></span><span class="marker"></span></span></div>
+        </div>
+        <p class="note">Valori simulati, non diagnostici. Lumentis è oggi un prototipo non clinico.</p>
       </div>
     </div>
-  </section>
 
-  <!-- ─── Services ─────────────────────────────────────────────────────────── -->
-  <section id="services">
-    <div class="container">
-      <span class="label reveal">What We Do Today</span>
-      <h2 class="reveal reveal-delay-1">Data Science Consulting</h2>
-      <p class="reveal reveal-delay-2">
-        Full Stack ML Engineer. We navigate complexity so you don't have to.
-        Specialised expertise at the intersection of advanced mathematics,
-        machine learning, and computer science, with a particular emphasis on
-        anomaly detection.
-        <a href="#about" class="service-link">See More <span aria-hidden="true">→</span></a>
-      </p>
+    <div class="timeline">
+      <div class="phase now"><span class="tag">Oggi</span><h3>Consulenza e prime beta</h3><ul><li>Consulenza data science per aziende e laboratori</li><li>Beta con i primi psicoterapeuti</li><li>Customer discovery in Italia e Canada</li></ul></div>
+      <div class="phase"><span class="tag">Prossimi passi</span><h3>Trial e neurofeedback</h3><ul><li>Trial sul declino cognitivo lieve</li><li>Neurofeedback personalizzato in tempo reale</li><li>Lancio di Brain Trails</li></ul></div>
+      <div class="phase"><span class="tag">Orizzonte</span><h3>Biomarcatori standard</h3><ul><li>Brain Foundation Model pre-addestrato su EEG</li><li>Indici neurali condivisi per diagnosi e scelta del trattamento</li></ul></div>
+    </div>
+  </div>
+</section>
 
-      <div class="service-cards grid-3 reveal">
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🤖</div>
-          <h3>ML &amp; AI Solutions</h3>
-          <p>
-            Custom algorithm and machine learning pipeline design for complex,
-            high-dimensional, and large-scale datasets where off-the-shelf tools
-            fall short. Topological Data Analysis a speciality.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=ML%20AI%20Solutions" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🩺</div>
-          <h3>Biomedical Data Analysis</h3>
-          <p>
-            End-to-end analysis of medical and wearable sensor data — from signal
-            processing and anomaly detection to statistical inference and clinical
-            reporting, with a focus on remote patient monitoring.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Biomedical%20Data%20Consulting" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">⚙️</div>
-          <h3>Industrial Quality Control</h3>
-          <p>
-            Integration of statistical process control and machine learning into
-            manufacturing workflows to proactively detect, predict, and prevent
-            defects before they reach production.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Industrial%20Quality%20Control" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🔧</div>
-          <h3>Model Rescue</h3>
-          <p>
-            Comprehensive audit, optimisation, and repair of underperforming ML
-            systems — whether generating excessive cloud costs, failing in production,
-            or missing latency targets.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Model%20Rescue" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🔬</div>
-          <h3>R&amp;D Partnerships</h3>
-          <p>
-            Embedded data science for university research labs in neuroscience,
-            environmental science, and other domains where data complexity demands
-            rigorous mathematical methods.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=RD%20Partnership" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">📊</div>
-          <h3>Business Insights</h3>
-          <p>
-            Data-driven decision support — churn prediction, dynamic pricing models,
-            and executive dashboards that translate raw data into actionable business
-            intelligence.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Business%20Insights" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🔍</div>
-          <h3>Exploratory Data Analysis</h3>
-          <p>
-            A structured, cost-effective entry point: data cleaning, KPI definition,
-            and robust statistical testing to surface the insights your data already
-            contains.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Exploratory%20Data%20Analysis" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🌐</div>
-          <h3>Express Website Creation</h3>
-          <p>
-            Looking for a simple, few-page website with catchy graphics, low cost,
-            and fast turnaround? We ship your site in just 10 business days across
-            three calls. Find out if your project is eligible.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Express%20Website%20Creation" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="service-card">
-          <div class="service-icon" aria-hidden="true">🏃</div>
-          <h3>Intelligent Sports Coaching Tools</h3>
-          <p>
-            Already built a professional app for sports coaches? Take it to the next
-            level with powerful analytics on performance and athletes' movements.
-          </p>
-          <a href="mailto:andrea@lumentis.ca?subject=Intelligent%20Sports%20Coaching%20Tools" class="service-link">
-            Enquire <span aria-hidden="true">→</span>
-          </a>
-        </div>
+<!-- ================= CONSULENZA ================= -->
+<section class="section" id="consulenza" style="padding-top:0">
+  <div class="wrap">
+    <div class="consult-top">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span>Cosa facciamo oggi</span>
+        <h2>Data science dove gli strumenti standard non bastano.</h2>
+        <p>Full stack ML engineering all'incrocio tra matematica avanzata, machine learning e informatica. Applicazioni biomedicali, industriali e finanziarie, con particolare attenzione alle serie temporali.</p>
       </div>
+      <a class="btn btn-ghost" href="#contatti" data-subject="Other">Prenota una discovery call <span class="arrow">→</span></a>
+    </div>
+    <div class="specialties">
+      <span class="tag">Anomaly detection</span><span class="tag">Serie temporali</span><span class="tag">Topological Data Analysis</span><span class="tag">Dati ad alta dimensionalità</span>
+    </div>
+    <div class="services">
+      <article class="service" style="--c:var(--trail-a)"><span class="note">ML e AI</span><h3>Soluzioni ML e AI</h3><p>Algoritmi e pipeline su misura per dataset complessi, ad alta dimensionalità e su larga scala, dove gli strumenti pronti non arrivano.</p><a class="ask" href="#contatti" data-subject="Data Science - ML & AI Solutions">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-b)"><span class="note">Biomedicale</span><h3>Analisi di dati biomedici</h3><p>Dai sensori indossabili al report clinico: signal processing, anomaly detection, inferenza statistica. Focus sul monitoraggio remoto dei pazienti.</p><a class="ask" href="#contatti" data-subject="Data Science - Biomedical Data Analysis">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-c)"><span class="note">Industria</span><h3>Controllo qualità industriale</h3><p>Controllo statistico di processo e machine learning nei flussi produttivi, per prevedere e prevenire i difetti prima che arrivino in produzione.</p><a class="ask" href="#contatti" data-subject="Data Science - Industrial Quality Control">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-d)"><span class="note">Audit</span><h3>Model rescue</h3><p>Audit, ottimizzazione e riparazione di sistemi ML che costano troppo in cloud, falliscono in produzione o mancano i target di latenza.</p><a class="ask" href="#contatti" data-subject="Data Science - Model Rescue">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-a)"><span class="note">Ricerca</span><h3>Partnership R&amp;D</h3><p>Data science integrata nei laboratori universitari di neuroscienze, scienze ambientali e altri ambiti in cui i dati richiedono metodi rigorosi.</p><a class="ask" href="#contatti" data-subject="Data Science - R&D Partnerships">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-b)"><span class="note">Business</span><h3>Business insights</h3><p>Previsione del churn, modelli di pricing dinamico e dashboard direzionali che trasformano i dati grezzi in decisioni.</p><a class="ask" href="#contatti" data-subject="Data Science - Business Insights">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-c)"><span class="note">Primo passo</span><h3>Analisi esplorativa</h3><p>Un punto di partenza strutturato ed economico: pulizia dei dati, definizione dei KPI e test statistici robusti.</p><a class="ask" href="#contatti" data-subject="Data Science - Exploratory Data Analysis">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-d)"><span class="note">Web</span><h3>Siti express</h3><p>Siti di poche pagine con grafica curata e costi contenuti, consegnati in 10 giorni lavorativi e tre call.</p><a class="ask" href="#contatti" data-subject="Data Science - Express Website Creation">Richiedi <span class="arrow">→</span></a></article>
+      <article class="service" style="--c:var(--trail-a)"><span class="note">Sport</span><h3>Coaching sportivo</h3><p>Analytics su performance e movimenti degli atleti, da integrare in app professionali per allenatori già esistenti.</p><a class="ask" href="#contatti" data-subject="Data Science - Intelligent Sports Coaching Tools">Richiedi <span class="arrow">→</span></a></article>
+    </div>
+  </div>
+</section>
 
-      <div class="services-cta reveal">
-        <a href="mailto:andrea@lumentis.ca?subject=Consulting%20Enquiry" class="btn btn-primary">
-          Book a Discovery Call
-        </a>
+<!-- ================= TEAM ================= -->
+<section class="section" id="team" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow"><span class="dot"></span>Team</span>
+      <h2>Matematica, neuroscienze e prodotto.</h2>
+    </div>
+    <div class="team">
+      <article class="founder">
+        <div class="person"><span class="avatar" aria-hidden="true">AM</span><div><b>Andrea Marino</b><span>CEO e Founder</span></div></div>
+        <p>Matematico diventato imprenditore nelle neurotecnologie: dalle medaglie d'oro alle Olimpiadi italiane di matematica al postdoc alla University of Victoria, con dieci anni di data science applicata.</p>
+        <div class="edu">
+          <div><span class="note">BSc Matematica</span><b>Scuola Normale Superiore</b><span>Pisa</span></div>
+          <div><span class="note">MSc Matematica</span><b>Sorbonne Université</b><span>Parigi</span></div>
+          <div><span class="note">PhD Matematica</span><b>Università di Roma Tor Vergata</b><span>Roma</span></div>
+          <div><span class="note">Postdoc</span><b>University of Victoria</b><span>Neuroscienze e topologia applicata</span></div>
+          <div><span class="note">MRC</span><b>Simon Fraser University</b><span>Research Commercialization</span></div>
+        </div>
+        <div class="medals">
+          <span class="medal"><i style="--m:var(--gold)"></i>2 ori · Olimpiadi di Matematica</span>
+          <span class="medal"><i style="--m:var(--silver)"></i>Argento · Matematica</span>
+          <span class="medal"><i style="--m:var(--bronze)"></i>Bronzo · Matematica</span>
+          <span class="medal"><i style="--m:var(--silver)"></i>Argento · Informatica</span>
+        </div>
+        <div class="creds">
+          <div><b>Consulenza e ricerca</b>Analisi di dati cerebrali con l'Istituto Superiore di Sanità · monitoraggio remoto dei pazienti per Orangee · consulenza tecnica per Cooperativa Sophia</div>
+          <div><b>Insegnamento</b>University of Victoria · Brilliant.org · bootcamp Python di Generation.org · campi olimpici di matematica</div>
+        </div>
+      </article>
+      <div class="side-team">
+        <article class="mate">
+          <div class="person"><span class="avatar sm" aria-hidden="true">GP</span><div><b style="font-size:18px">Gabriella Pernice</b><span>Co-founder e CPO</span></div></div>
+          <p>Prodotto, ricerca con i clinici e customer discovery tra Italia e Canada.</p>
+          <span class="tag tag-draft" style="justify-self:start">Testo da completare</span>
+        </article>
+        <article class="mate">
+          <div class="person"><span class="avatar sm" aria-hidden="true">A</span><div><b style="font-size:18px">Alessio</b><span>Engineering</span></div></div>
+          <p>Piattaforma e neurofeedback in tempo reale.</p>
+          <span class="tag tag-draft" style="justify-self:start">Ruolo da confermare</span>
+        </article>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ─── About ─────────────────────────────────────────────────────────────── -->
-  <section id="about">
-    <div class="container">
-      <div class="about-header reveal">
-        <span class="label">The Founder</span>
-        <h2>Andrea Marino</h2>
-        <p>
-          CEO &amp; Founder of Lumentis. Mathematician turned neurotechnology
-          entrepreneur — from gold medals at the Italian Mathematical Olympiad
-          to postdoctoral research at the University of Victoria, with a decade
-          of applied data science along the way.
-        </p>
+<!-- ================= CONTATTI ================= -->
+<section class="section" id="contatti" style="padding-top:0">
+  <div class="wrap contact">
+    <div>
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span>Contatti</span>
+        <h2>Lavoriamo insieme.</h2>
+        <p>Che tu cerchi un partner per la data science, voglia investire in Lumentis o semplicemente saperne di più, scrivici.</p>
       </div>
-
-      <div class="about-grid">
-        <!-- Left: Education + Awards -->
-        <div>
-          <div class="about-deco reveal">
-            <img src="images/knots.png" alt="Mathematical knots — a symbol of interconnected complexity" loading="lazy" />
-          </div>
-
-          <h3 class="reveal" style="margin-bottom: 28px;">Education</h3>
-          <div class="timeline reveal">
-            <div class="timeline-item">
-              <div class="timeline-year">BSc Mathematics</div>
-              <h4>Scuola Normale Superiore, Pisa</h4>
-              <p>Elite Italian institution, full scholarship competition.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">MSc Mathematics</div>
-              <h4>UPMC Sorbonne Université, Paris</h4>
-              <p>Advanced geometry and analysis, Paris mathematics tradition.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">PhD Mathematics</div>
-              <h4>University of Rome Tor Vergata</h4>
-              <p>Doctoral research in pure and applied mathematics.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">Postdoctoral Fellow</div>
-              <h4>University of Victoria</h4>
-              <p>Neuroscience data analysis and applied topology research.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">MRC — i2I / Beedie SFU</div>
-              <h4>Master in Research Commercialization</h4>
-              <p>Entrepreneurship and technology transfer, Simon Fraser University.</p>
-            </div>
-          </div>
-
-          <h3 class="reveal" style="margin: 48px 0 20px;">Awards</h3>
-          <div class="awards reveal">
-            <span class="award-badge badge-gold">🥇 Gold — Math Olympiad</span>
-            <span class="award-badge badge-gold">🥇 Gold — Math Olympiad</span>
-            <span class="award-badge badge-silver">🥈 Silver — Math Olympiad</span>
-            <span class="award-badge badge-bronze">🥉 Bronze — Math Olympiad</span>
-            <span class="award-badge badge-silver">🥈 Silver — Informatics Olympiad</span>
-          </div>
-        </div>
-
-        <!-- Right: Experience -->
-        <div>
-          <h3 class="reveal" style="margin-bottom: 28px;">Experience</h3>
-
-          <div class="exp-cols reveal">
-            <div class="exp-col">
-              <h4>Education &amp; Teaching</h4>
-              <ul>
-                <li>Sessional Teacher, University of Victoria</li>
-                <li>Content Creator, Brilliant.org</li>
-                <li>Math Olympiad Camp Organizer</li>
-                <li>Python Teacher, Generation.org Bootcamps</li>
-                <li>Private Lessons &amp; University Admission Coach</li>
-              </ul>
-            </div>
-            <div class="exp-col">
-              <h4>Consulting</h4>
-              <ul>
-                <li>Biomedical Data Consulting — Remote Patient Monitoring, Orangee</li>
-                <li>Tech Consulting — Cooperativa Sophia</li>
-                <li>Brain Data Analyst Collaboration — ISS (Italian National Institute of Health)</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="about-deco reveal" style="margin-top: 48px;">
-            <img src="images/braids.png" alt="Braid diagrams — a symbol of interwoven mathematical structure" loading="lazy" />
-          </div>
-        </div>
+      <div class="intents">
+        <button class="intent" type="button" data-subject="Lumentis - Become an Investor">Investire in Lumentis</button>
+        <button class="intent" type="button" data-subject="Lumentis - Join our Beta Clinicians">Clinici beta</button>
+        <button class="intent" type="button" data-subject="Lumentis - Enroll in a Trial">Partecipare a un trial</button>
+        <button class="intent" type="button" data-subject="Lumentis - Become a Partner">Diventare partner</button>
       </div>
-
-      <div class="skills reveal">
-        <h3 style="margin-bottom: 28px;">Skills</h3>
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h4>Machine Learning &amp; AI</h4>
-            <div class="skill-tags">
-              <span class="skill-tag">Python (Pandas, scikit-learn, PyTorch, TensorFlow, NumPy)</span>
-              <span class="skill-tag">Deep Neural Networks &amp; Classical ML</span>
-              <span class="skill-tag">Model Optimization (Numba, Vectorization, ONNX, vLLM)</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Engineering &amp; Infrastructure</h4>
-            <div class="skill-tags">
-              <span class="skill-tag">HPC &amp; Parallel Computing (Slurm)</span>
-              <span class="skill-tag">Linux &amp; Git</span>
-              <span class="skill-tag">APIs (FastAPI, Docker)</span>
-              <span class="skill-tag">Databases (BigQuery, SQL)</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Tools &amp; Automation</h4>
-            <div class="skill-tags">
-              <span class="skill-tag">Google Sheets</span>
-              <span class="skill-tag">Tableau / MATLAB / Octave</span>
-              <span class="skill-tag">AI Coding Agents (Claude Code, n8n)</span>
-              <span class="skill-tag">Web Development</span>
-            </div>
-          </div>
-        </div>
+      <div class="details">
+        <div><span class="note">Email</span><span class="copy-line"><span id="mail">andrea@lumentis.ca</span><button class="copy-btn" id="copyMail" type="button">Copia</button></span></div>
+        <div><span class="note">Ufficio</span><span>329 Howe St, Unit 272<br>Vancouver BC V6C 3N2, Canada</span></div>
+        <div><span class="note">Founder</span><span>Andrea Marino, CEO e Founder</span></div>
       </div>
     </div>
-  </section>
-
-  <!-- ─── Contact ───────────────────────────────────────────────────────────── -->
-  <section id="contact">
-    <div class="container contact-inner">
-      <span class="label reveal">Get in Touch</span>
-      <h2 class="reveal reveal-delay-1">Let's Work Together</h2>
-      <p class="reveal reveal-delay-2">
-        Whether you need a data science partner, want to invest in LumentisCBT,
-        or simply want to learn more — we'd love to hear from you.
-      </p>
-
-      <div class="contact-layout">
-        <div class="contact-info reveal">
-          <div class="info-item">
-            <h4>Email</h4>
-            <p><a href="mailto:andrea@lumentis.ca">andrea@lumentis.ca</a></p>
-          </div>
-          <div class="info-item">
-            <h4>Office</h4>
-            <p>329 Howe St, Unit 272<br/>Vancouver BC V6C 3N2<br/>Canada</p>
-          </div>
-          <div class="info-item">
-            <h4>Founder</h4>
-            <p>Andrea Marino<br/>CEO &amp; Founder</p>
-          </div>
-        </div>
-
-        <!-- Netlify Form -->
-        <form
-          id="contact-form"
-          name="contact"
-          method="POST"
-          data-netlify="true"
-          data-netlify-honeypot="bot-field"
-          class="contact-form reveal reveal-delay-1"
-          novalidate
-        >
-          <input type="hidden" name="form-name" value="contact" />
-          <div hidden>
-            <label>Don't fill this out: <input name="bot-field" /></label>
-          </div>
-
-          <div class="form-row">
-            <div class="form-field">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" placeholder="Your name" required />
-            </div>
-            <div class="form-field">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="you@example.com" required />
-            </div>
-          </div>
-
-          <div class="form-field">
-            <label for="subject">Subject</label>
-            <select id="subject" name="subject" required>
-              <option value="" disabled selected>Select a subject…</option>
-              <optgroup label="LumentisCBT">
-                <option value="Lumentis - Become an Investor">Lumentis - Become an Investor</option>
-                <option value="Lumentis - Join our Beta Clinicians">Lumentis - Join our Beta Clinicians</option>
-                <option value="Lumentis - Enroll in a Trial">Lumentis - Enroll in a Trial</option>
-                <option value="Lumentis - Become a Partner">Lumentis - Become a Partner</option>
-              </optgroup>
-              <optgroup label="Data Science Consulting">
-                <option value="Data Science - ML &amp; AI Solutions">Data Science - ML &amp; AI Solutions</option>
-                <option value="Data Science - Biomedical Data Analysis">Data Science - Biomedical Data Analysis</option>
-                <option value="Data Science - Industrial Quality Control">Data Science - Industrial Quality Control</option>
-                <option value="Data Science - Model Rescue">Data Science - Model Rescue</option>
-                <option value="Data Science - R&amp;D Partnerships">Data Science - R&amp;D Partnerships</option>
-                <option value="Data Science - Business Insights">Data Science - Business Insights</option>
-                <option value="Data Science - Exploratory Data Analysis">Data Science - Exploratory Data Analysis</option>
-                <option value="Data Science - Express Website Creation">Data Science - Express Website Creation</option>
-                <option value="Data Science - Intelligent Sports Coaching Tools">Data Science - Intelligent Sports Coaching Tools</option>
-              </optgroup>
-              <option value="other">Other…</option>
-            </select>
-          </div>
-
-          <div class="form-field" id="subject-other-field" hidden>
-            <label for="subject-other">Please specify</label>
-            <input type="text" id="subject-other" name="subject-other" placeholder="Tell us what you're interested in" />
-          </div>
-
-          <div class="form-field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" placeholder="Tell us about your project or question…" required></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
-            Send Message
-          </button>
-        </form>
+    <!-- Per ricevere i messaggi senza aprire la posta: data-endpoint="https://formspree.io/f/XXXX" (o un altro servizio). Vedi README. -->
+    <form class="form" id="contactForm" data-endpoint="" novalidate>
+      <div class="hp" aria-hidden="true"><label for="cf-gotcha">Non compilare</label><input id="cf-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <div class="two">
+        <div class="field"><label for="cf-name">Nome</label><input id="cf-name" name="name" required autocomplete="name" placeholder="Il tuo nome"></div>
+        <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="nome@esempio.it"></div>
       </div>
-    </div>
-  </section>
+      <div class="field">
+        <label for="cf-subject">Oggetto</label>
+        <select id="cf-subject" name="subject">
+          <option value="">Scegli un oggetto…</option>
+          <optgroup label="Lumentis">
+            <option value="Lumentis - Become an Investor">Investire in Lumentis</option>
+            <option value="Lumentis - Join our Beta Clinicians">Unirsi ai clinici beta</option>
+            <option value="Lumentis - Enroll in a Trial">Partecipare a un trial</option>
+            <option value="Lumentis - Become a Partner">Diventare partner</option>
+          </optgroup>
+          <optgroup label="Data science">
+            <option value="Data Science - ML & AI Solutions">Soluzioni ML e AI</option>
+            <option value="Data Science - Biomedical Data Analysis">Analisi di dati biomedici</option>
+            <option value="Data Science - Industrial Quality Control">Controllo qualità industriale</option>
+            <option value="Data Science - Model Rescue">Model rescue</option>
+            <option value="Data Science - R&D Partnerships">Partnership R&amp;D</option>
+            <option value="Data Science - Business Insights">Business insights</option>
+            <option value="Data Science - Exploratory Data Analysis">Analisi esplorativa</option>
+            <option value="Data Science - Express Website Creation">Siti express</option>
+            <option value="Data Science - Intelligent Sports Coaching Tools">Coaching sportivo</option>
+          </optgroup>
+          <option value="Other">Altro…</option>
+        </select>
+      </div>
+      <div class="field" id="otherField" hidden><label for="cf-other">Specifica</label><input id="cf-other" name="other" placeholder="Di cosa vuoi parlarci?"></div>
+      <div class="field"><label for="cf-msg">Messaggio</label><textarea id="cf-msg" name="message" required placeholder="Raccontaci il tuo progetto o la tua domanda"></textarea></div>
+      <button class="btn btn-primary" type="submit" style="justify-self:start">Invia messaggio <span class="arrow">→</span></button>
+      <p class="form-status" id="formStatus" role="status"></p>
+      <p class="form-privacy">Usiamo i tuoi dati solo per risponderti. <a href="privacy.html">Informativa privacy</a></p>
+    </form>
+  </div>
+</section>
+</main>
 
-  <!-- ─── Footer ───────────────────────────────────────────────────────────── -->
-  <footer>
-    <div class="container footer-inner">
-      <span class="footer-logo"><img src="images/logo-dark-bg.png" alt="Lumentis"></span>
-
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="#vision">Vision</a>
-        <a href="#product">LumentisCBT</a>
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div style="display:grid; gap:10px; max-width:340px">
+        <a class="brand" href="#top"><svg aria-hidden="true"><use href="#orb"/></svg>Lumentis</a>
+        <p>Strutture nascoste, portate alla luce. Neurotecnologia e data science da Vancouver.</p>
+      </div>
+      <nav aria-label="Piè di pagina">
+        <a href="#cosa-facciamo">Cosa facciamo</a><a href="#prodotti">Prodotti</a><a href="#ricerca">Ricerca</a><a href="#visione">Visione</a><a href="#consulenza">Consulenza</a><a href="#team">Team</a><a href="#contatti">Contatti</a>
       </nav>
-
-      <p class="footer-copy">© 2026 Lumentis Analytics Inc. All rights reserved.</p>
     </div>
-  </footer>
+    <div class="legal">
+      <p>© 2026 Lumentis Analytics Inc. · 329 Howe St, Unit 272, Vancouver BC</p>
+      <p class="note">PROTOTIPO NON CLINICO · <a href="privacy.html">PRIVACY</a></p>
+    </div>
+  </div>
+</footer>
 
-  <!-- Scripts -->
-  <script src="js/main.js" defer></script>
+<!-- Togliere questa etichetta quando i contenuti sono approvati -->
+<div class="draft-pill" aria-hidden="true">Bozza v0.1 · contenuti da validare</div>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
