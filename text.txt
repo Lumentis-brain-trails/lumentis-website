@@ -1,1 +1,7 @@
-Ready!
+Lumentis website - status, November 2026
+
+Live at https://lumentis.ca (Netlify, deployed from main).
+New site: Lumentis as the company (brain training on wearable EEG), Braintrails as
+its first app (cognitive training for mild cognitive impairment), trefoil mark in
+the rainbow palette, contact form on Netlify Forms, privacy policy, no cookies.
+See claude.md for the brief and how the site is built.

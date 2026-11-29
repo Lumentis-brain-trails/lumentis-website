@@ -1,78 +1,56 @@
-I want to create a website for my Lumentis Startup. 
+# Lumentis website (lumentis.ca)
 
-*Techical Side*
-I will host the code on GitHub and deploy it via Netlify. I would like the website to be a static HTML/CSS/JS.
+Brief for anyone, human or agent, working on this site. Updated November 2026.
 
-*Business and Vision Description*
-Long term, my vision is to bring neural activity analysis into everyday clinical practice, to help with diagnosis and treatment selection of neuropsychiatric disorders.
+## Technical side
+- Static HTML/CSS/JS, no build step. GitHub repo `Lumentis-brain-trails/lumentis-website`,
+  deployed by Netlify from `main` (`netlify.toml`, `publish = "."`).
+- Pages: `index.html` (one-pager), `privacy.html`. Styles in `assets/css/`, script in
+  `assets/js/main.js`, fonts self-hosted in `assets/fonts/` (Manrope, IBM Plex Mono),
+  images in `assets/img/`. Icons, manifest, `robots.txt`, `sitemap.xml` at the root.
+- No cookies, no analytics, no external services: keep it that way, or update the
+  privacy policy (Cookies section) in the same change.
+- Contact form: Netlify Forms, form name `contact`, fields `name`, `email`, `subject`,
+  `subject-other`, `message`, honeypot `bot-field`. It is POSTed url-encoded to `/`;
+  messages land in Netlify → Forms and in the notification emails set there. It only
+  works on Netlify, not on a local server.
+- To preview locally: `python3 -m http.server 8765` in the repo root.
+- Changes go through a pull request to `main`; merging deploys. Rollback = revert the
+  merge commit (or publish the previous deploy in Netlify).
 
-Medium term, I want to create a product for CBT psychotherapists t that will help in the treatment of ADHD, anxiety, burnout, insomnia. LuMentisCBT bridges the gap between neural data and clinical practice. By mapping wearable EEG biomarkers to patient homework between sessions, our AI identifies cognitive stuck patterns with scientific precision. We empower therapists to validate hypotheses and monitor progress with objective data, strengthening—not replacing—the therapeutic alliance.
+## Business and vision
+- **Lumentis** (Lumentis Analytics Inc., Vancouver) is the company: brain training on
+  wearable EEG, across the conditions where the brain can be trained. A headband's
+  signal becomes a map of each person's brain states (embeddings from an EEG
+  foundation model arranged by topology into a landscape), with reproducible
+  indicators a clinician can read between visits.
+- **Braintrails** is the first app: cognitive training for mild cognitive impairment
+  (Easy = guided exercises without a headband; Premium = neurofeedback with an EEG
+  headband). The app lives at https://www.lumentis.online (Log in / Create an account).
+  More apps for other conditions may follow; they share the same platform and
+  clinician dashboard.
+- Long term: numerical biomarkers of neural activity, "a blood test for the brain".
+- First trial: 48 adults with MCI, 8 weeks of home sessions, double-blind,
+  sham-controlled, with a neuroscience lab in Victoria.
+- Data science consulting continues alongside (services listed in the Consulting section).
 
-Short term, I will be doing R&D with the University of Victoria, as well as offering consulting services in Data Science.
+## Brand and design
+- Dark ground (`#07090e`), pastel rainbow accents: cyan `#60d8e8`, amber `#f9ba4a`,
+  pink `#ff9cce`, violet `#a082ee`.
+- Lumentis mark: the trefoil knot (from the original logo) redrawn in SVG with the
+  rainbow along the strand; defined once as `<symbol id="orb">` in each page and in
+  `assets/img/favicon.svg`. The original logo sources stay in `images/`.
+- Braintrails keeps its own mark (`assets/img/braintrails-mark.svg`), used only on the
+  Braintrails app card.
+- The brain landscape is our embedding landscape: height = time spent in each region,
+  plus the trail. Never show EEG bands (alpha/beta/theta) or Hz.
+- Animations stay; they respect `prefers-reduced-motion`. Mobile menu is a burger icon.
+- Site copy is in English.
 
-*Goals*
-I want my website to advertise my Data Science Services, convey my brand identity, highlight my long-term vision, and hook investors for the medium term product LumentisCBT.
+## Team
+- Andrea Marino, CEO and Founder (andrea@lumentis.ca; education, awards and
+  experience are in the Team section and in `CV_marino.pdf`).
+- Gabriella Pernice, Co-founder and CPO.
+- Alessio, Co-founder and CTO.
 
-*Design*
-
-I want the website to be clean and simple. The design should be consistent with the colors used in moodboard.png. The palette is given at palette.png. Typical graphical elements that you can use for emblisshment or backgrounds arein "Pictures": geometric objects like calabi-yau manifolds, knots, braids, and most importantly networks (eg coming from application of Mapper in Topological Data Analysis). 
-
-It should give this idea of calmness, order, structure, in the middle of chaos. I want to convey that my services will solve your problems with no doubt, that I have a highly specialized education that makes it easy for me to navigate complex scenarios, and that I know almost-magical tools to solve seemingly chaotic problems.
-
-*Structure*
-It should be a one-pager, with strips that change colors and deliver one section of the website. 
-
-The first strip should use a hero background with a colored network like colored network.png, light netrwork.avif or light network3.avif. It should be on the background, with a transparency filter, behind the text. 
-
-The contact information at the bottom should have a transparent version of the penrose tiling on the background.
-
-*Data Consulting Section*
-
-The section on Data Consulting Services should have a badge for each kind of service example. Each badge should have a little icon representative of the service, a title, and a short description transofmring the folllowing informal descriptions into professional-sounding ones. The example services are:
--  "ML & AI Solutions": designing algorithms and data strctures to solve complex problems with chaotic and large datasets
-
-- "Biomedical Data Analysis": analyzing medical data, especially for wearables, to support clinical practice, especially for anomaly detection and standard data analysis.
--  "Industrial Quality Control": integration of data analysis with manifactring processes to prevent or find defects.
-- "Model Rescue": when a model is not working properly, is costing too much cloud money, or is slower than expected, we offer an audit of the model, optimization, and repair of the failing parts.
-- "R&D Partnerships": we provide the data science arm of University Labs, especially in neuroscience and environmental studies (climate, clean energy, oceanography) where data are chaotic and analysis is crucial.
-- "Business Insights": we offer services like churn prediction, dynamic pricing, and decision-making support.
-- "Exploratory Data Analysis": a cheaper alternative to ML&AI solutions, where we clean the data, define KPI, and provide basic statistical testing.
-
-*Background on Founder* 
-The website should contain my information: 
-- CEO & Founder: Andrea Marino
-- email address: andrea@lumentis.ca
-- office address: 329 HOWE ST, UNIT 272, VANCOUVER BC V6C 3N2, CANADA
-
-It should also contain my education details, Awards, and Work Experiences. They can be found more thoroughly in the Curriculum Vitae, but this is a snapshot.
-
-Education:
-- Bachelor in Mathematics at Scuola Normale Superiore, Pisa
-- Master in Mathematics at UPMC Sorbonne Universitè
-- PhD in Mathematics at Unviersity of Rome Tor Vergata
-- Postdoctoral Fellow at University of Victoria
-- Master in Research Commercialization with Beedie SFU, formally i2I Skills Training Program
-
-Awards:
-- 2 Gold Medals, 1 Silver Medal, 1 Bronze Medal at Italian National Math Olympiads
-- Silver Medal at National Informatics Olympiad
-
-Work Experiences:
-- Education: Sessional Teacher at UVic; content Creator for Brilliant.org; Math Olympiad Camp Organizer; Python Teacher for generation.org bootcamps; private lessons and university admission coach
-- Consulting: Biomedical Data Consulting for Remote Patient Monitoring with Orangee; Tech Consulting for Cooperativa Sophia; Brain Data Analyst Collaboration with ISS; 
-
-Skills:
-- Python, including Pandas, Scikit, PyTorch, Tensorflow, Numpy
-- Experience High Performance Computing Clouds, parallel computing, Slurm Workload Manager
-- Confident in Linux environments, Git
-- In-Depth understanding of Deep Neural Networks & Classical Machine Learning Algorithms
-- Database management systems (BigQuery,SQL)
-- API creation with FastAPI and Docker
-- Extensive Experience of Google Sheets
-- Rudiments of Tableau, Matlab, Octave
-- Experience with Coding Agents (Claude Code & N8N)
-- Ability to create simple websites
-- Optimization skills with Numba Compiler, Vectorization, ONNX & vLLM
-
-
-
+Office: 329 Howe St, Unit 272, Vancouver BC V6C 3N2, Canada.
