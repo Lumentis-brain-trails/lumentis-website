@@ -32,7 +32,6 @@ Brief for anyone, human or agent, working on this site. Updated November 2026.
 - Long term: numerical biomarkers of neural activity, "a blood test for the brain".
 - First trial: 48 adults with MCI, 8 weeks of home sessions, double-blind,
   sham-controlled, with a neuroscience lab in Victoria.
-- Data science consulting continues alongside (services listed in the Consulting section).
 
 ## Brand and design
 - Dark ground (`#07090e`), pastel rainbow accents: cyan `#60d8e8`, amber `#f9ba4a`,
