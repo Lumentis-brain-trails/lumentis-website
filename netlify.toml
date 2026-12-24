@@ -16,6 +16,11 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    # security review 2026-12-24: HTTPS only for a year, no framing by other sites
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
 # the password page and its encrypted parts: not for search engines; the parts change
 # only when a new file is protected, and then all of them do
@@ -30,3 +35,42 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "no-cache"
+
+# The site publishes the repository's root, so working files would be served too: the
+# agent brief, notes, design sources, tools and the CV (not linked from any page).
+
+[[redirects]]
+  from = "/claude.md"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/text.txt"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/CV_marino.pdf"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/images/*.xcf"
+  to = "/404"
+  status = 404
+  force = true
