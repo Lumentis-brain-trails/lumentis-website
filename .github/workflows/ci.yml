@@ -9,3 +9,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 .github/scripts/check_site.py
+      - run: node tools/check-download.mjs
