@@ -1,0 +1,19 @@
+/* The password page (download.html). Everything else comes from style.css. */
+.dl{display:grid; gap:36px; max-width:calc(560px + 40px)}
+.dl-nav{margin-left:auto}
+.dl-head{display:grid; gap:14px; justify-items:start}
+.dl-head h1{font-size:clamp(32px,4.6vw,48px); font-weight:700; letter-spacing:-.035em; line-height:1.06}
+.dl-head p{font-size:17px; font-weight:300; color:var(--ink-2)}
+.dl-card{display:grid; gap:16px; padding:26px; background:var(--surface); border:1px solid var(--hairline); border-radius:22px}
+.dl-card .btn{justify-self:start}
+.dl-card .field input{font:500 17px var(--font-data); letter-spacing:.06em}
+.dl-show{display:inline-flex; align-items:center; gap:8px; font-size:14px; color:var(--ink-2); cursor:pointer}
+.dl-show input{width:18px; height:18px; accent-color:var(--trail-b)}
+.dl-meter{height:8px; border-radius:999px; background:var(--surface-3); overflow:hidden}
+.dl-meter span{display:block; height:100%; width:0; border-radius:inherit; background:var(--trail-gradient)}
+.dl-card .form-status.is-problem{color:var(--trail-a)}
+.dl-steps{display:grid; gap:12px; color:var(--ink-2)}
+.dl-steps h2{font-size:20px; font-weight:700; letter-spacing:-.02em; color:var(--ink)}
+.dl-steps ol{margin:0; padding-left:1.3em; display:grid; gap:8px}
+.dl-steps a{color:var(--ink)}
+@media (max-width:580px){ .dl-card{padding:20px} .dl-card .btn{justify-self:stretch} }
